@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Amodex</title>
+  <rect width="64" height="64" rx="10" fill="#1a252b"/>
+  <path fill="#f2f3f5" d="M12 15h40v8H36v29h-8V23H12z"/>
+  <path fill="#5373d1" d="M9 31h18v18H9z"/>
+  <path fill="#f2f3f5" d="m32 8 7 10H25z"/>
+</svg>

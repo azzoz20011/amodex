@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 90" role="img" aria-labelledby="title desc">
+  <title id="title">Amodex</title>
+  <desc id="desc">Amodex Logistics and Plastic Materials</desc>
+  <g fill="#17191b">
+    <path d="M4 13h58v9H39v60H28V22H4z"/>
+    <path d="m33 3 8 12H25z"/>
+    <text x="78" y="55" font-family="Arial,Helvetica,sans-serif" font-size="51" font-weight="700" letter-spacing="5">AMODEX</text>
+    <text x="79" y="79" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="600" letter-spacing="4.2" fill="#62666a">LOGISTICS &amp; PLASTIC MATERIALS</text>
+    <rect x="360" y="13" width="2" height="67" fill="#62666a"/>
+    <text x="376" y="53" font-family="Arial,'Noto Kufi Arabic',sans-serif" font-size="18" font-weight="700" direction="rtl">أمودكس</text>
+  </g>
+  <path fill="#5373d1" d="M6 38h21v21H6z"/>
+</svg>
